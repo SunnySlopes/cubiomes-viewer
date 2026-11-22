@@ -43,7 +43,8 @@ OBJS = \
 	features/end_city.o \
 	features/fortress.o \
 	features/stronghold.o \
-	features/ore.o
+	features/ore.o \
+	features/mineshaft.o
 
 libcubiomes: $(OBJS)
 	$(AR) $(ARFLAGS) libcubiomes.a $(OBJS)
