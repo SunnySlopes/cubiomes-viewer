@@ -1,6 +1,7 @@
 #include "world.h"
 
 #include "util.h"
+#include "overworld_fossil_scan.h"
 
 #include "cubiomes/features/end_city.h"
 #include "cubiomes/features/fortress.h"
@@ -160,6 +161,18 @@ QStringList VarPos::detail() const
         if (v.cracked)
             sinfo.append("cracked");
     }
+    else if (type == Overworld_Fossil)
+    {
+        // FossilVariant: Diamond_Fossil=0, Coal_Fossil=1
+        sinfo.append(v.biome == 0 ? "diamond" : "coal");
+        sinfo.append(QString::asprintf("y=%d", v.y));
+        if (v.size)
+            sinfo.append(QString::asprintf("variant=%d", v.size));
+        if (v.sx && v.sz)
+            sinfo.append(QString::asprintf("%dx%dx%d", v.sx, v.sy, v.sz));
+        if (v.cracked)
+            sinfo.append(QString::asprintf("ore=%d", v.start));
+    }
     return sinfo;
 }
 
@@ -229,7 +242,7 @@ void getStructs(std::vector<VarPos> *out, const StructureConfig sconf,
                 if (sconf.structType == End_City)
                 {
                     SurfaceNoise sn;
-                    initSurfaceNoise(&sn, DIM_END, wi.seed);
+                    initSurfaceNoise(&sn, DIM_END, wi.seed, wi.mc);
                     int y = isViableEndCityTerrain(&g, &sn, p.x, p.z);
                     if (!y)
                         continue;
@@ -286,6 +299,36 @@ void getStructs(std::vector<VarPos> *out, const StructureConfig sconf,
                 out->push_back(vp);
             }
         }
+    }
+}
+
+void getOverworldFossilStructs(std::vector<VarPos> *out,
+        WorldInfo wi, int x0, int z0, int x1, int z1)
+{
+    if (wi.mc < MC_1_13 || !out)
+        return;
+
+    OverworldFossilPos buf[256];
+    int n = getOverworldFossils(wi.mc, wi.seed, x0, z0, x1, z1, buf, 256, 0);
+    for (int i = 0; i < n; i++)
+    {
+        Pos p = { buf[i].x, buf[i].z };
+        VarPos vp = VarPos(p, Overworld_Fossil);
+        vp.v.biome = buf[i].type; // Coal_Fossil=0? Diamond=0 Coal=1
+        vp.v.y = buf[i].y;
+        vp.v.rotation = buf[i].rot;
+        vp.v.size = buf[i].fossilIndex;
+        vp.v.sx = buf[i].sx;
+        vp.v.sy = buf[i].sy;
+        vp.v.sz = buf[i].sz;
+        vp.v.x = 0;
+        vp.v.z = 0;
+        if (buf[i].numOreBlocks >= 0)
+        {
+            vp.v.cracked = 1; // marks ore count as known
+            vp.v.start = (uint8_t)buf[i].numOreBlocks;
+        }
+        out->push_back(vp);
     }
 }
 
@@ -509,16 +552,26 @@ void Quad::run()
     }
     else if (pixs < 0)
     {
-        int structureType = mapopt2stype(sopt);
-        if (structureType >= 0)
+        int x0 = ti*blocks, x1 = (ti+1)*blocks;
+        int z0 = tj*blocks, z1 = (tj+1)*blocks;
+        if (sopt == D_FOSSIL)
         {
-            int x0 = ti*blocks, x1 = (ti+1)*blocks;
-            int z0 = tj*blocks, z1 = (tj+1)*blocks;
             std::vector<VarPos>* st = new std::vector<VarPos>();
-            StructureConfig sconf;
-            if (getStructureConfig(structureType, wi.mc, &sconf))
-                getStructs(st, sconf, wi, dim, x0, z0, x1, z1, lopt.mode == LOPT_STRUCTS);
+            if (wi.mc >= MC_1_13 && dim == DIM_OVERWORLD)
+                getOverworldFossilStructs(st, wi, x0, z0, x1, z1);
             spos = st;
+        }
+        else
+        {
+            int structureType = mapopt2stype(sopt);
+            if (structureType >= 0)
+            {
+                std::vector<VarPos>* st = new std::vector<VarPos>();
+                StructureConfig sconf;
+                if (getStructureConfig(structureType, wi.mc, &sconf))
+                    getStructs(st, sconf, wi, dim, x0, z0, x1, z1, lopt.mode == LOPT_STRUCTS);
+                spos = st;
+            }
         }
     }
     done = true;
@@ -610,7 +663,7 @@ void Level::init4map(QWorld *w, int pix, int layerscale)
     }
 
     applySeed(&g, dim, wi.seed);
-    initSurfaceNoise(&sn, dim, wi.seed);
+    initSurfaceNoise(&sn, dim, wi.seed, wi.mc);
     this->isdel = &w->isdel;
     sopt = D_NONE;
     if (dim == DIM_OVERWORLD && lopt.isClimate(wi.mc))
@@ -861,7 +914,7 @@ void QWorld::setDim(int dim, LayerOpt lopt)
     this->dim = dim;
     this->lopt = lopt;
     applySeed(&g, dim, wi.seed);
-    initSurfaceNoise(&sn, dim, g.seed);
+    initSurfaceNoise(&sn, dim, g.seed, g.mc);
 
     int pixs, lcnt;
     if (lopt.mode == LOPT_HEIGHT)
@@ -1411,7 +1464,7 @@ void QWorld::draw(QPainter& painter, int vw, int vh, qreal focusx, qreal focusz,
             continue;
         if (lopt.mode == LOPT_STRUCTS)
         {
-            if (sopt == D_GEODE || sopt == D_WELL)
+            if (sopt == D_GEODE || sopt == D_WELL || sopt == D_FOSSIL)
                 continue;
         }
 

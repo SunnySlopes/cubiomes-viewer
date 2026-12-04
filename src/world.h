@@ -31,6 +31,12 @@ const QPixmap& getMapIcon(int opt, VarPos *variation = 0);
 void getStructs(std::vector<VarPos> *out, const StructureConfig sconf,
         WorldInfo wi, int dim, int x0, int z0, int x1, int z1, bool nogen = false);
 
+/* Synthetic type for overworld fossils (not a cubiomes StructureType). */
+enum { Overworld_Fossil = FEATURE_NUM };
+
+void getOverworldFossilStructs(std::vector<VarPos> *out,
+        WorldInfo wi, int x0, int z0, int x1, int z1);
+
 enum {
     HV_GRAYSCALE        = 0,
     HV_SHADING          = 1,

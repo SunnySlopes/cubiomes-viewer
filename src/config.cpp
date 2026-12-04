@@ -165,6 +165,7 @@ QString mapopt2display(int opt)
     case D_FORTESS:     return QApplication::translate("Map", "Nether Fortress");
     case D_BASTION:     return QApplication::translate("Map", "Bastion Remnant");
     case D_CAMP:        return QApplication::translate("Map", "Abandoned Camp");
+    case D_FOSSIL:      return QApplication::translate("Map", "Fossil");
     case D_ENDCITY:     return QApplication::translate("Map", "End City");
     case D_GATEWAY:     return QApplication::translate("Map", "End Gateway");
     default: return "";
@@ -201,6 +202,7 @@ const char *mapopt2str(int opt) // to resource string
     case D_FORTESS:     return "fortress";
     case D_BASTION:     return "bastion";
     case D_CAMP:        return "camp";
+    case D_FOSSIL:      return "fossil";
     case D_ENDCITY:     return "endcity";
     case D_GATEWAY:     return "gateway";
     default:            return "";
@@ -235,6 +237,7 @@ int str2mapopt(const char *s) // from resource string
     if (!strcmp(s, "fortress"))     return D_FORTESS;
     if (!strcmp(s, "bastion"))      return D_BASTION;
     if (!strcmp(s, "camp"))         return D_CAMP;
+    if (!strcmp(s, "fossil"))       return D_FOSSIL;
     if (!strcmp(s, "endcity"))      return D_ENDCITY;
     if (!strcmp(s, "gateway"))      return D_GATEWAY;
     return D_NONE;
@@ -266,6 +269,7 @@ int mapopt2stype(int opt)
     case D_FORTESS:     return Fortress;
     case D_BASTION:     return Bastion;
     case D_CAMP:        return Abandoned_Camp;
+    case D_FOSSIL:      return -1; // overworld fossil is not a StructureType
     case D_ENDCITY:     return End_City;
     case D_GATEWAY:     return End_Gateway;
     default:
@@ -297,7 +301,7 @@ int MapConfig::getTileSize(int opt) const
 {
     if (opt == D_MANSION)
         return 1280 * 16;
-    if (opt == D_GEODE)
+    if (opt == D_GEODE || opt == D_FOSSIL)
         return 128 * 16;
     return 512 * 16;
 }
@@ -315,6 +319,7 @@ void MapConfig::reset()
         opts[i].enabled = true;
     }
     opts[D_GEODE].scale = 16;
+    opts[D_FOSSIL].scale = 16;
     zoomEnabled = false;
 }
 

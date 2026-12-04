@@ -44,7 +44,7 @@ void ExportWorker::runWorkItem(const ExportWorkItem& work)
     if (mt->heightvis >= 0 && mt->dim == DIM_OVERWORLD)
     {
         SurfaceNoise sn;
-        initSurfaceNoise(&sn, DIM_OVERWORLD, mt->wi.seed);
+        initSurfaceNoise(&sn, DIM_OVERWORLD, mt->wi.seed, mt->wi.mc);
         int stepbits = mt->scale == 1 ? 2 : 0;
         applyHeightShading(rgb, r, &g, &sn, stepbits, mt->heightvis, true, &mt->stop);
     }

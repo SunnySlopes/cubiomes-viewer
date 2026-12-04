@@ -39,11 +39,15 @@ OBJS = \
 	util.o \
 	quadbase.o \
 	carver.o \
+	sin.o \
+	xrms.o \
 	features/abandoned_camp.o \
 	features/end_city.o \
 	features/fortress.o \
 	features/stronghold.o \
-	features/ore.o
+	features/ore.o \
+	features/mineshaft.o \
+	features/overworld_fossil.o
 
 libcubiomes: $(OBJS)
 	$(AR) $(ARFLAGS) libcubiomes.a $(OBJS)

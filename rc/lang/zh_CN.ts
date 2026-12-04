@@ -555,6 +555,11 @@
         <source>Dappled Forest</source>
         <translation>斑驳森林</translation>
     </message>
+    <message>
+        <location filename="../../src/util.cpp" line="166"/>
+        <source>Ice Caves</source>
+        <translation>冰封洞穴</translation>
+    </message>
 </context>
 <context>
     <name>BiomeColorDialog</name>
@@ -2200,22 +2205,22 @@ Leave blank for the default behaviour</source>
 <context>
     <name>Filter</name>
     <message>
-        <location filename="../../src/search.cpp" line="35"/>
+        <location filename="../../src/search.cpp" line="36"/>
         <source>Conditions</source>
         <translation>条件</translation>
     </message>
     <message>
-        <location filename="../../src/search.cpp" line="61"/>
+        <location filename="../../src/search.cpp" line="62"/>
         <source>[script missing]</source>
         <translation>[脚本缺失]</translation>
     </message>
     <message>
-        <location filename="../../src/search.cpp" line="298"/>
+        <location filename="../../src/search.cpp" line="299"/>
         <source>missing script for condition %1</source>
         <translation>条件 %1 没有脚本！</translation>
     </message>
     <message>
-        <location filename="../../src/search.cpp" line="303"/>
+        <location filename="../../src/search.cpp" line="304"/>
         <source>Condition %1:
 </source>
         <translation>条件 %1:
@@ -2656,7 +2661,17 @@ Leave blank for the default behaviour</source>
         <translation>特指返程折跃门, 而非那些你打龙开的折跃门</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="579"/>
+        <location filename="../../src/search.h" line="577"/>
+        <source>Overworld fossil</source>
+        <translation>主世界化石</translation>
+    </message>
+    <message>
+        <location filename="../../src/search.h" line="578"/>
+        <source>Coal fossils (1.13+) and diamond fossils (1.18+) in desert/swamp biomes. Uses terrain checks and may be slower than other structure filters.</source>
+        <translation>生成于沙漠和沼泽的煤炭化石(1.13+)和钻石化石(1.18+)，因为需要进行地形检查所以可能慢于其他结构搜索条件</translation>
+    </message>
+    <message>
+        <location filename="../../src/search.h" line="586"/>
         <source>Abandoned camp</source>
         <translation>废弃营地</translation>
     </message>
@@ -3833,8 +3848,8 @@ Applies only to feature-structures of region-size = 32 and chunk-gap = 8, in par
     </message>
     <message>
         <location filename="../../src/mainwindow.ui" line="731"/>
-        <location filename="../../src/mainwindow.cpp" line="1048"/>
-        <location filename="../../src/mainwindow.cpp" line="1358"/>
+        <location filename="../../src/mainwindow.cpp" line="1049"/>
+        <location filename="../../src/mainwindow.cpp" line="1359"/>
         <source>Undock map</source>
         <translation>开启地图小窗</translation>
     </message>
@@ -3904,12 +3919,12 @@ Applies only to feature-structures of region-size = 32 and chunk-gap = 8, in par
         <translation>末地</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="338"/>
+        <location filename="../../src/mainwindow.cpp" line="339"/>
         <source>Show %1</source>
         <translation>显示 %1</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="215"/>
+        <location filename="../../src/mainwindow.cpp" line="216"/>
         <source>Conditions</source>
         <translation>条件</translation>
     </message>
@@ -3924,99 +3939,99 @@ Applies only to feature-structures of region-size = 32 and chunk-gap = 8, in par
         <translation>前往坐标原点并重置缩放比例</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="219"/>
+        <location filename="../../src/mainwindow.cpp" line="220"/>
         <source>Help: Conditions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="220"/>
+        <location filename="../../src/mainwindow.cpp" line="221"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The search conditions define the properties by which potential seeds are filtered.&lt;/p&gt;&lt;p&gt;Conditions can reference each other to produce relative positional dependencies (indicated with the ID in square brackets [XY]). When a condition passes its check, it usually yields just one location that other conditions can reference. An exception to this are structure conditions with exactly one required instance. In this case, each found structure occurence is examined separately instead. On the other hand, a condition that checks for a structure cluster, will average the position of all occurences and yield a single position.&lt;/p&gt;&lt;p&gt;Standard biome conditions yield the center of the testing area as they evaluate the area as a whole. To locate the position of a given biome you can use the designated &lt;b&gt;locate&lt;/b&gt; filters, or use a spiral iterator to scan an area with a localized condition.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="244"/>
+        <location filename="../../src/mainwindow.cpp" line="245"/>
         <source>Seed generator (48-bit)</source>
         <translation>种子生成器(低48二进制位)</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="247"/>
+        <location filename="../../src/mainwindow.cpp" line="248"/>
         <source>Help: Seed generator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="248"/>
+        <location filename="../../src/mainwindow.cpp" line="249"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;For some searches, the 48-bit structure seed candidates can be generated without searching, which can vastly reduce the search space that has to be checked.&lt;/p&gt;&lt;p&gt;The generator mode &lt;b&gt;Auto&lt;/b&gt; is recommended for general use, which automatically selects suitable options based on the conditions list.&lt;/p&gt;&lt;p&gt;The &lt;b&gt;Quad-feature&lt;/b&gt; mode produces candidates for quad&amp;#8209;structures that have a uniform distribution of region&amp;#8209;size=32 and chunk&amp;#8209;gap=8, such as swamp huts.&lt;/p&gt;&lt;p&gt;A perfect &lt;b&gt;Quad-monument&lt;/b&gt; structure constellation does not actually exist, but some extremely rare structure seed bases get close, with over 90&amp;#37; of the area within 128 blocks. The generator uses a precomputed list of these seed bases.&lt;/p&gt;&lt;p&gt;Using a &lt;b&gt;Seed list&lt;/b&gt; you can provide a custom set of 48-bit candidates. Optionally, a salt value can be added and the seeds can be region transposed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="272"/>
+        <location filename="../../src/mainwindow.cpp" line="273"/>
         <source>Matching seeds</source>
         <translation>符合条件的种子</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="278"/>
+        <location filename="../../src/mainwindow.cpp" line="279"/>
         <source>Help: Matching seeds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="279"/>
+        <location filename="../../src/mainwindow.cpp" line="280"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The list of seeds acts as a buffer onto which suitable seeds are added when they are found. You can also copy the seed list, or paste seeds into the list. Selecting a seed will open it in the map view.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="575"/>
+        <location filename="../../src/mainwindow.cpp" line="576"/>
         <source>Failed to open file:
 &quot;%1&quot;</source>
         <translation>无法打开以下文件:
 &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="815"/>
+        <location filename="../../src/mainwindow.cpp" line="816"/>
         <source>text</source>
         <comment>Seed input type</comment>
         <translatorcomment>种子导入文件类型</translatorcomment>
         <translation>文本文件</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="817"/>
+        <location filename="../../src/mainwindow.cpp" line="818"/>
         <source>random</source>
         <comment>Seed input type</comment>
         <translatorcomment>种子导入文件类型</translatorcomment>
         <translation>任意文件</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="831"/>
+        <location filename="../../src/mainwindow.cpp" line="832"/>
         <source>Save progress</source>
         <translation>导出进度</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="830"/>
-        <location filename="../../src/mainwindow.cpp" line="843"/>
+        <location filename="../../src/mainwindow.cpp" line="831"/>
+        <location filename="../../src/mainwindow.cpp" line="844"/>
         <source>Session files (*.session *.txt);;Any files (*)</source>
         <translation>会话文件 (*.session *.txt);;任意文件 (*)</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="853"/>
+        <location filename="../../src/mainwindow.cpp" line="854"/>
         <source>Load progress</source>
         <translation>导入进度</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="1033"/>
+        <location filename="../../src/mainwindow.cpp" line="1034"/>
         <source>Save screenshot</source>
         <translation>保存截图</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="1032"/>
+        <location filename="../../src/mainwindow.cpp" line="1033"/>
         <source>Images (*.png *.jpg *.ppm)</source>
         <translation>图像文件 (*.png *.jpg *.ppm)</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="1054"/>
+        <location filename="../../src/mainwindow.cpp" line="1055"/>
         <source>Redock map</source>
         <translation>关闭地图小窗</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="1203"/>
+        <location filename="../../src/mainwindow.cpp" line="1204"/>
         <source>The application will need to be restarted before all changes can take effect.</source>
         <translation>Cubiomes Viewer需要重启以应用所有更改</translation>
     </message>
@@ -4155,11 +4170,16 @@ Applies only to feature-structures of region-size = 32 and chunk-gap = 8, in par
     </message>
     <message>
         <location filename="../../src/config.cpp" line="168"/>
+        <source>Fossil</source>
+        <translation>主世界化石</translation>
+    </message>
+    <message>
+        <location filename="../../src/config.cpp" line="169"/>
         <source>End City</source>
         <translation>末地城</translation>
     </message>
     <message>
-        <location filename="../../src/config.cpp" line="169"/>
+        <location filename="../../src/config.cpp" line="170"/>
         <source>End Gateway</source>
         <translation>末地折跃门</translation>
     </message>
@@ -4378,7 +4398,7 @@ In versions 1.19 - 1.19.2, the world generation can have interesting artifacts a
         <translation>信息</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="588"/>
+        <location filename="../../src/mainwindow.cpp" line="589"/>
         <source>Failed to open session file:
 &quot;%1&quot;</source>
         <translation>无法打开以下进度文件:
@@ -5103,7 +5123,7 @@ condition missing or out of order.</source>
     </message>
     <message>
         <location filename="../../src/tabstructures.ui" line="58"/>
-        <location filename="../../src/tabstructures.cpp" line="354"/>
+        <location filename="../../src/tabstructures.cpp" line="369"/>
         <source>Analyze</source>
         <translation>统计</translation>
     </message>
@@ -5130,15 +5150,15 @@ condition missing or out of order.</source>
     <message>
         <location filename="../../src/tabstructures.ui" line="123"/>
         <location filename="../../src/tabstructures.ui" line="193"/>
-        <location filename="../../src/tabstructures.cpp" line="512"/>
-        <location filename="../../src/tabstructures.cpp" line="553"/>
-        <location filename="../../src/tabstructures.cpp" line="579"/>
+        <location filename="../../src/tabstructures.cpp" line="527"/>
+        <location filename="../../src/tabstructures.cpp" line="568"/>
+        <location filename="../../src/tabstructures.cpp" line="594"/>
         <source>seed</source>
         <translation>种子</translation>
     </message>
     <message>
         <location filename="../../src/tabstructures.ui" line="128"/>
-        <location filename="../../src/tabstructures.cpp" line="512"/>
+        <location filename="../../src/tabstructures.cpp" line="527"/>
         <source>structure</source>
         <translation>结构</translation>
     </message>
@@ -5150,22 +5170,22 @@ condition missing or out of order.</source>
     <message>
         <location filename="../../src/tabstructures.ui" line="138"/>
         <location filename="../../src/tabstructures.ui" line="208"/>
-        <location filename="../../src/tabstructures.cpp" line="512"/>
-        <location filename="../../src/tabstructures.cpp" line="579"/>
+        <location filename="../../src/tabstructures.cpp" line="527"/>
+        <location filename="../../src/tabstructures.cpp" line="594"/>
         <source>x</source>
         <translation>X</translation>
     </message>
     <message>
         <location filename="../../src/tabstructures.ui" line="143"/>
         <location filename="../../src/tabstructures.ui" line="213"/>
-        <location filename="../../src/tabstructures.cpp" line="512"/>
-        <location filename="../../src/tabstructures.cpp" line="579"/>
+        <location filename="../../src/tabstructures.cpp" line="527"/>
+        <location filename="../../src/tabstructures.cpp" line="594"/>
         <source>z</source>
         <translation>Z</translation>
     </message>
     <message>
         <location filename="../../src/tabstructures.ui" line="148"/>
-        <location filename="../../src/tabstructures.cpp" line="512"/>
+        <location filename="../../src/tabstructures.cpp" line="527"/>
         <source>details</source>
         <translation>详细信息</translation>
     </message>
@@ -5176,25 +5196,25 @@ condition missing or out of order.</source>
     </message>
     <message>
         <location filename="../../src/tabstructures.ui" line="198"/>
-        <location filename="../../src/tabstructures.cpp" line="579"/>
+        <location filename="../../src/tabstructures.cpp" line="594"/>
         <source>type</source>
         <translation>种类</translation>
     </message>
     <message>
         <location filename="../../src/tabstructures.ui" line="203"/>
-        <location filename="../../src/tabstructures.cpp" line="579"/>
+        <location filename="../../src/tabstructures.cpp" line="594"/>
         <source>distance</source>
         <translation>距离</translation>
     </message>
     <message>
         <location filename="../../src/tabstructures.ui" line="218"/>
-        <location filename="../../src/tabstructures.cpp" line="579"/>
+        <location filename="../../src/tabstructures.cpp" line="594"/>
         <source>radius</source>
         <translation>半径</translation>
     </message>
     <message>
         <location filename="../../src/tabstructures.ui" line="223"/>
-        <location filename="../../src/tabstructures.cpp" line="579"/>
+        <location filename="../../src/tabstructures.cpp" line="594"/>
         <source>spawn area</source>
         <translation>有效刷怪面积</translation>
     </message>
@@ -5248,23 +5268,23 @@ condition missing or out of order.</source>
         <translation>使用可见范围</translation>
     </message>
     <message>
-        <location filename="../../src/tabstructures.cpp" line="384"/>
-        <location filename="../../src/tabstructures.cpp" line="480"/>
+        <location filename="../../src/tabstructures.cpp" line="399"/>
+        <location filename="../../src/tabstructures.cpp" line="495"/>
         <source>Stop</source>
         <translation>停止</translation>
     </message>
     <message>
-        <location filename="../../src/tabstructures.cpp" line="608"/>
+        <location filename="../../src/tabstructures.cpp" line="623"/>
         <source>Export structure analysis</source>
         <translation>导出结构统计结果</translation>
     </message>
     <message>
-        <location filename="../../src/tabstructures.cpp" line="608"/>
+        <location filename="../../src/tabstructures.cpp" line="623"/>
         <source>Text files (*.txt *csv);;Any files (*)</source>
         <translation>文本文件 (*.txt *csv);;任意文件 (*)</translation>
     </message>
     <message>
-        <location filename="../../src/tabstructures.cpp" line="618"/>
+        <location filename="../../src/tabstructures.cpp" line="633"/>
         <source>Failed to open file for export:
 &quot;%1&quot;</source>
         <translation>无法打开以下导出文件:

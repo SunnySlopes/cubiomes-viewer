@@ -61,22 +61,37 @@ void AnalysisStructures::runStructs(Generator *g)
         if (!mapshow[sopt])
             continue;
 
-        int stype = mapopt2stype(sopt);
         st.clear();
-        StructureConfig sconf;
-        if (!getStructureConfig(stype, wi.mc, &sconf))
-            continue;
+        int sdim = DIM_OVERWORLD;
+        const char *sname = nullptr;
 
-        if (dim != DIM_UNDEF && dim != sconf.dim)
-            continue;
-
-        getStructs(&st, sconf, wi, sconf.dim, area.x1, area.z1, area.x2, area.z2);
+        if (sopt == D_FOSSIL)
+        {
+            if (wi.mc < MC_1_13)
+                continue;
+            if (dim != DIM_UNDEF && dim != DIM_OVERWORLD)
+                continue;
+            getOverworldFossilStructs(&st, wi, area.x1, area.z1, area.x2 + 1, area.z2 + 1);
+            sname = "fossil";
+        }
+        else
+        {
+            int stype = mapopt2stype(sopt);
+            StructureConfig sconf;
+            if (!getStructureConfig(stype, wi.mc, &sconf))
+                continue;
+            if (dim != DIM_UNDEF && dim != sconf.dim)
+                continue;
+            getStructs(&st, sconf, wi, sconf.dim, area.x1, area.z1, area.x2, area.z2);
+            sdim = sconf.dim;
+            sname = struct2str(stype);
+        }
         if (st.empty())
             continue;
 
         QTreeWidgetItem* stitem = new QTreeWidgetItem(seeditem);
         stitem->setText(C_SEED, "-");
-        stitem->setText(C_STRUCT, struct2str(stype));
+        stitem->setText(C_STRUCT, sname);
         stitem->setData(C_COUNT, Qt::DisplayRole, QVariant::fromValue(st.size()));
         if (!collect)
             continue;
@@ -89,7 +104,7 @@ void AnalysisStructures::runStructs(Generator *g)
             item->setData(C_X, Qt::DisplayRole, QVariant::fromValue(vp.p.x));
             item->setData(C_Z, Qt::DisplayRole, QVariant::fromValue(vp.p.z));
             item->setData(0, Qt::UserRole+0, QVariant::fromValue(wi.seed));
-            item->setData(0, Qt::UserRole+1, QVariant::fromValue(sconf.dim));
+            item->setData(0, Qt::UserRole+1, QVariant::fromValue(sdim));
             item->setData(0, Qt::UserRole+2, QVariant::fromValue(vp.p));
             QStringList sinfo = vp.detail();
             if (!sinfo.empty())

@@ -161,6 +161,7 @@ SOURCES += \
         src/main.cpp \
         src/util.cpp \
         src/widgets.cpp \
+        src/overworld_fossil_scan.c \
         src/world.cpp
 
 HEADERS += \
@@ -227,7 +228,8 @@ HEADERS += \
         src/mainwindow.h \
         src/util.h \
         src/widgets.h \
-        src/world.h
+        src/world.h \
+        src/overworld_fossil_scan.h
 
 FORMS += \
         src/aboutdialog.ui \

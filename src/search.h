@@ -571,7 +571,14 @@ static const struct FilterList : private FilterInfo
             "when defeating the dragon.")
         };
 
-        // F_FOSSIL kept in enum for saved-condition compatibility; not offered in UI
+        list[F_FOSSIL] = FilterInfo{
+            CAT_STRUCT, 1, LOC_RAD, 0, 1, BR_CLUST, MC_1_13, MC_NEWEST, 0, 0, disp++,
+            "fossil",
+            QT_TRANSLATE_NOOP("Filter", "Overworld fossil"),
+            QT_TRANSLATE_NOOP("Filter",
+            "Coal fossils (1.13+) and diamond fossils (1.18+) in desert/swamp biomes. "
+            "Uses terrain checks and may be slower than other structure filters.")
+        };
 
         list[F_CAMP] = FilterInfo{
             CAT_STRUCT, 1, LOC_RAD, Abandoned_Camp, 1, BR_CLUST, MC_26_3, MC_NEWEST, 0, 0, disp++,
