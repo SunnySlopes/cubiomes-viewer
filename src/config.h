@@ -125,7 +125,7 @@ enum {
     D_PORTALN,
     D_FORTESS,
     D_BASTION,
-    D_FOSSIL,
+    D_FOSSILN,
     D_ENDCITY,
     D_GATEWAY,
     // non-recurring structures
