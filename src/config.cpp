@@ -196,13 +196,13 @@ const char *mapopt2str(int opt) // to resource string
     case D_TRAILRUINS:  return "trails";
     case D_CHAMBERS:    return "chambers";
     case D_PORTAL:      return "portal";
-    case D_PORTALN:     return "portal";
+    case D_PORTALN:     return "portaln";
     case D_SPAWN:       return "spawn";
     case D_STRONGHOLD:  return "stronghold";
     case D_CAMP:        return "camp";
     case D_FORTESS:     return "fortress";
     case D_BASTION:     return "bastion";
-    case D_FOSSILN:     return "fossil";
+    case D_FOSSILN:     return "fossiln";
     case D_ENDCITY:     return "endcity";
     case D_GATEWAY:     return "gateway";
     default:            return "";
