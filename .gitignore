@@ -1,4 +1,10 @@
 cubiomes-viewer.pro.user
 build
+make/
+qrc_*.cpp
+moc_*.cpp
+ui_*.h
+*.o
+*.a
 src/libwinsane/*.o
 **/.directory

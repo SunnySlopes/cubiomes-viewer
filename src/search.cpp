@@ -345,7 +345,7 @@ void SearchThreadEnv::prepareSurfaceNoise(int dim)
 {
     if (surfdim != dim)
     {
-        initSurfaceNoise(&sn, dim, seed);
+        initSurfaceNoise(&sn, dim, seed, this->mc);
         surfdim = dim;
     }
 }

@@ -229,7 +229,7 @@ void getStructs(std::vector<VarPos> *out, const StructureConfig sconf,
                 if (sconf.structType == End_City)
                 {
                     SurfaceNoise sn;
-                    initSurfaceNoise(&sn, DIM_END, wi.seed);
+                    initSurfaceNoise(&sn, DIM_END, wi.seed, wi.mc);
                     int y = isViableEndCityTerrain(&g, &sn, p.x, p.z);
                     if (!y)
                         continue;
@@ -610,7 +610,7 @@ void Level::init4map(QWorld *w, int pix, int layerscale)
     }
 
     applySeed(&g, dim, wi.seed);
-    initSurfaceNoise(&sn, dim, wi.seed);
+    initSurfaceNoise(&sn, dim, wi.seed, wi.mc);
     this->isdel = &w->isdel;
     sopt = D_NONE;
     if (dim == DIM_OVERWORLD && lopt.isClimate(wi.mc))
@@ -861,7 +861,7 @@ void QWorld::setDim(int dim, LayerOpt lopt)
     this->dim = dim;
     this->lopt = lopt;
     applySeed(&g, dim, wi.seed);
-    initSurfaceNoise(&sn, dim, g.seed);
+    initSurfaceNoise(&sn, dim, g.seed, wi.mc);
 
     int pixs, lcnt;
     if (lopt.mode == LOPT_HEIGHT)
