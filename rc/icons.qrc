@@ -64,8 +64,8 @@
         <file>icons/fossil_d.png</file>
         <file>icons/portaln.png</file>
         <file>icons/portaln_d.png</file>
-        <file>icons/fossiln_d.png</file>
         <file>icons/fossiln.png</file>
+        <file>icons/fossiln_d.png</file>
         <file>icons/gateway.png</file>
         <file>icons/gateway_d.png</file>
         <file>icons/mineshaft.png</file>
@@ -94,8 +94,5 @@
         <file>icons/zoom.png</file>
         <file>icons/chambers.png</file>
         <file>icons/chambers_d.png</file>
-        <file>icons/camp.png</file>
-        <file>icons/camp_copper.png</file>
-        <file>icons/camp_d.png</file>
     </qresource>
 </RCC>

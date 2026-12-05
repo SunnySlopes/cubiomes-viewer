@@ -47,7 +47,8 @@ OBJS = \
 	features/stronghold.o \
 	features/ore.o \
 	features/mineshaft.o \
-	features/overworld_fossil.o
+	features/overworld_fossil.o \
+	features/ocean_ruin.o 
 
 libcubiomes: $(OBJS)
 	$(AR) $(ARFLAGS) libcubiomes.a $(OBJS)

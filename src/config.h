@@ -123,7 +123,6 @@ enum {
     D_CAMP,
     D_FOSSIL,
     D_PORTAL,
-    D_CAMP,
     D_PORTALN,
     D_FORTESS,
     D_BASTION,
