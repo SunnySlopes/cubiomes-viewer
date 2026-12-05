@@ -189,7 +189,8 @@ MainWindow::MainWindow(QString sessionpath, QString resultspath, QWidget *parent
     ui->toolBar->addSeparator();
     addMapAction(D_FORTESS);
     addMapAction(D_BASTION);
-    addMapAction(D_FOSSIL);
+    addMapAction(D_PORTALN);
+    addMapAction(D_FOSSILN);
     ui->toolBar->addSeparator();
     addMapAction(D_ENDCITY);
     addMapAction(D_GATEWAY);
@@ -1119,8 +1120,9 @@ void MainWindow::onActionHistory(QAction *act)
 
 void MainWindow::onActionMapToggled(int sopt, bool show)
 {
-    if (sopt == D_PORTAL) // overworld portals should also control nether
-        getMapView()->setShow(D_PORTALN, show);
+	//overworld portals should not control nether now
+    //if (sopt == D_PORTAL) // overworld portals should also control nether
+    //    getMapView()->setShow(D_PORTALN, show);
     getMapView()->setShow(sopt, show);
 }
 

@@ -2644,7 +2644,7 @@ Leave blank for the default behaviour</source>
     </message>
     <message>
         <location filename="../../src/search.h" line="577"/>
-        <source>Nether fossil</source>
+        <source>Nether Fossil</source>
         <translation>下界化石</translation>
     </message>
     <message>

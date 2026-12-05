@@ -93,7 +93,7 @@ enum
     F_NOISE_SAMPLE,
     F_CHAMBERS,
     F_DM,  // Double Monument - added at end for backwards compatibility
-    F_FOSSIL,
+    F_FOSSILN,
     F_CAMP,
     // new filters should be added here at the end to keep some downwards compatibility
     FILTER_MAX,
@@ -562,10 +562,10 @@ static const struct FilterList : private FilterInfo
             ""
         };
 
-        list[F_FOSSIL] = FilterInfo{
+        list[F_FOSSILN] = FilterInfo{
             CAT_STRUCT, 0, LOC_RAD, Nether_Fossil, 1, BR_CLUST, MC_1_16_1, MC_NEWEST, -1, 0, disp++,
-            "fossil",
-            QT_TRANSLATE_NOOP("Filter", "Nether fossil"),
+            "fossiln",
+            QT_TRANSLATE_NOOP("Filter", "Nether Fossil"),
             ""
         };
 
