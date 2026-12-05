@@ -735,7 +735,7 @@
     </message>
     <message>
         <location filename="../../src/conditiondialog.ui" line="47"/>
-        <location filename="../../src/conditiondialog.cpp" line="1177"/>
+        <location filename="../../src/conditiondialog.cpp" line="1179"/>
         <source>Select type</source>
         <translation>选择种类</translation>
     </message>
@@ -1466,24 +1466,24 @@ yield each sampled position individually</source>
         </translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="949"/>
+        <location filename="../../src/conditiondialog.cpp" line="951"/>
         <source>Cave biomes do not generate above Y = 246.
 The sampling height should be lowered.</source>
         <translation>洞穴群系无法生成在 Y &gt;= 246 的地方, 请考虑降低采样高度。</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="950"/>
-        <location filename="../../src/conditiondialog.cpp" line="982"/>
+        <location filename="../../src/conditiondialog.cpp" line="952"/>
+        <location filename="../../src/conditiondialog.cpp" line="984"/>
         <source>Continue anyway?</source>
         <translation>是否继续?</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="981"/>
+        <location filename="../../src/conditiondialog.cpp" line="983"/>
         <source>The selected area does not contain a range where a quad-structure can generate.</source>
         <translation>这片区域无法生成任何四联结构。</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1256"/>
+        <location filename="../../src/conditiondialog.cpp" line="1258"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The area can be entered via &lt;b&gt;custom&lt;/b&gt; rectangle, that is defined by its two opposing corners, relative to a center point. These bounds are inclusive.&lt;/p&gt;&lt;p&gt;Alternatively, the area can be defined as a &lt;b&gt;centered square&lt;/b&gt; with a certain side length. In this case the area has the bounds: [-X/2, +X/2] on both axes, rounding down and bounds included. For example a centered square with side 3 will go from -2 to 1 for both the X and Z axes.&lt;/p&gt;&lt;p&gt;Some filters have a scaling associated with them. This means the condition only checks on a grid with that spacing. An area with a range from -21 to 21 at scale 1:16 may effectively be expanded to -32 to 31, and get sampled at -32, -16, 0 and 16.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -1528,87 +1528,87 @@ The sampling height should be lowered.</source>
         <translation>区域不够大</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="948"/>
+        <location filename="../../src/conditiondialog.cpp" line="950"/>
         <source>Bad Surface Height</source>
         <translation>采样高度过高</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="961"/>
+        <location filename="../../src/conditiondialog.cpp" line="963"/>
         <source>No Allowed Biomes</source>
         <translation>未选择允许生成的群系</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="958"/>
+        <location filename="../../src/conditiondialog.cpp" line="960"/>
         <source>The set of allowed biomes is empty, which can never be satisfied. Please include some biomes for the required proportion.</source>
         <translation>未选择允许生成的群系，条件无法满足。请增加一些允许生成的群系！</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="980"/>
+        <location filename="../../src/conditiondialog.cpp" line="982"/>
         <source>Bad Area for Quad-Structure</source>
         <translation>无法生成四联结构</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1255"/>
+        <location filename="../../src/conditiondialog.cpp" line="1257"/>
         <source>Help: area entry</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1434"/>
+        <location filename="../../src/conditiondialog.cpp" line="1436"/>
         <source>(~%1 sq. chunks)</source>
         <translation>(~%1 平方区块)</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1436"/>
+        <location filename="../../src/conditiondialog.cpp" line="1438"/>
         <source>(%1 sq. chunks)</source>
         <translation>(%1 平方区块)</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1444"/>
+        <location filename="../../src/conditiondialog.cpp" line="1446"/>
         <source>Unsaved changes</source>
         <translation>更改未保存</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1445"/>
+        <location filename="../../src/conditiondialog.cpp" line="1447"/>
         <source>Discard unsaved changes?</source>
         <translation>确认丢弃所有未保存的更改?</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1534"/>
+        <location filename="../../src/conditiondialog.cpp" line="1536"/>
         <source>Save lua script</source>
         <translation>保存Lua脚本</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1534"/>
+        <location filename="../../src/conditiondialog.cpp" line="1536"/>
         <source>Lua script (*.lua)</source>
         <translation>Lua脚本 (*.lua)</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1549"/>
+        <location filename="../../src/conditiondialog.cpp" line="1551"/>
         <source>Empty check functions</source>
         <translation>检查函数为空</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1550"/>
+        <location filename="../../src/conditiondialog.cpp" line="1552"/>
         <source>Village along the way from A to B</source>
         <translation>从A到B沿路上的村庄</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1591"/>
+        <location filename="../../src/conditiondialog.cpp" line="1593"/>
         <source>Lua examples</source>
         <translation>Lua 脚本示例</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1592"/>
+        <location filename="../../src/conditiondialog.cpp" line="1594"/>
         <source>Replace editor content with example:</source>
         <translation>将编辑器内容替换为示例</translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1618"/>
+        <location filename="../../src/conditiondialog.cpp" line="1620"/>
         <source>Help: Lua script</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/conditiondialog.cpp" line="1619"/>
+        <location filename="../../src/conditiondialog.cpp" line="1621"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Lua scripts allow the user to write custom filters. A valid Lua filtering script has to define a&lt;/p&gt;&lt;p&gt;&lt;b&gt;check(seed, at, deps)&lt;/b&gt;&lt;/p&gt;&lt;p&gt;function, that evaluates when a seed satisfies the condition. It should return a &lt;b&gt;x, z&lt;/b&gt; value pair that is the block position for other conditions to reference as the relative location. If the condition fails, the function can return &lt;b&gt;nil&lt;/b&gt; instead.&lt;/p&gt;&lt;p&gt;The arguments of &lt;b&gt;check()&lt;/b&gt; are in order:&lt;/p&gt;&lt;p&gt;&lt;dl&gt;&lt;dt&gt;&lt;b&gt;seed&lt;/b&gt;&lt;dd&gt;the current world seed&lt;dt&gt;&lt;b&gt;at&lt;/b&gt; = {x, z}&lt;dd&gt;the relative location of the parent condition&lt;dt&gt;&lt;b&gt;deps&lt;/b&gt; = [..]{x, z, id, parent}&lt;dd&gt;a list of tables with information on the dependent conditions (i.e. those later in the conditions list)&lt;/dl&gt;&lt;/p&gt;&lt;p&gt;Optionally, the script can also define a &lt;b&gt;check48()&lt;/b&gt; function, with a similar prototype, that tests whether a given 48-bit seed base is worth investigating further.&lt;/p&gt;&lt;p&gt;A few global symbols are predefined. These include the biome ID and structure type enums from cubiomes, which means they can be referred to by their names (such as &lt;b&gt;flower_forest&lt;/b&gt; or &lt;b&gt;Village&lt;/b&gt;). Furthermore, the following functions are available:&lt;/p&gt;&lt;p&gt;&lt;dl&gt;&lt;dt&gt;&lt;b&gt;getBiomeAt(x, z)&lt;/b&gt;&lt;dt&gt;&lt;b&gt;getBiomeAt(x, y, z)&lt;/b&gt;&lt;dd&gt;returns the overworld biome at the given block coordinates&lt;/p&gt;&lt;p&gt;&lt;dt&gt;&lt;b&gt;getStructures(type, x1, z1, x2, z2)&lt;/b&gt;&lt;dd&gt;returns a list of &lt;b&gt;{x, z}&lt;/b&gt; structure positions for the specified structure &lt;b&gt;type&lt;/b&gt; within the area spanning the block positions &lt;b&gt;x1, z1&lt;/b&gt; to &lt;b&gt;x2, z2&lt;/b&gt;, or &lt;b&gt;nil&lt;/b&gt; upon failure&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2227,148 +2227,148 @@ Leave blank for the default behaviour</source>
 </translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="152"/>
+        <location filename="../../src/search.h" line="153"/>
         <source>OR logic gate</source>
         <translation>逻辑或</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="153"/>
+        <location filename="../../src/search.h" line="154"/>
         <source>Evaluates as true when any of the conditions that reference it (by relative location) are met. When no referencing conditions are defined, it defaults to true.</source>
         <translation>符合其中任一条件即返回true, 没有条件时默认为true</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="161"/>
+        <location filename="../../src/search.h" line="162"/>
         <source>NOT logic gate</source>
         <translation>逻辑否</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="162"/>
+        <location filename="../../src/search.h" line="163"/>
         <source>Evaluates as true when none of the conditions that reference it (by relative location) are met. When no referencing conditions are defined, it defaults to true.</source>
         <translation>没有任何符合的条件才返回true, 没有条件时默认为true</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="170"/>
+        <location filename="../../src/search.h" line="171"/>
         <source>Lua</source>
         <translation>Lua</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="171"/>
+        <location filename="../../src/search.h" line="172"/>
         <source>Define custom conditions using Lua scripts.</source>
         <translation>使用Lua脚本自定义条件</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="177"/>
+        <location filename="../../src/search.h" line="178"/>
         <source>Coordinate factor x/8</source>
         <translation>坐标系数 X/8</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="178"/>
+        <location filename="../../src/search.h" line="179"/>
         <source>Divides relative location by 8, from Overworld to Nether.</source>
         <translation>将坐标除以8, 用作主世界到地狱的坐标转换</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="184"/>
+        <location filename="../../src/search.h" line="185"/>
         <source>Coordinate factor x*8</source>
         <translation>坐标系数 X*8</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="185"/>
+        <location filename="../../src/search.h" line="186"/>
         <source>Multiplies relative location by 8, from Nether to Overworld.</source>
         <translation>将坐标乘以8, 用作地狱到主世界的坐标转换</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="191"/>
+        <location filename="../../src/search.h" line="192"/>
         <source>Spiral iterator</source>
         <translation>螺旋迭代器</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="192"/>
+        <location filename="../../src/search.h" line="193"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;Spiral iterator conditions can be used to move a testing position across a given area using a certain step size. Other conditions that refer to it as a relative location will be checked at each step. The iteration is performed in a spiral, so positions closer to the center get priority.&lt;/body&gt;&lt;/html&gt;</source>
         <translation>螺旋迭代器可以让其连带的搜索条件以固定步长遍历整片区域, 每一步所有条件都会重新检查一遍。
 迭代器会以螺旋状路径状遍历整片区域, 所以靠近区域中心的地方会被优先遍历到。</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="204"/>
+        <location filename="../../src/search.h" line="205"/>
         <source>Quad-hut (ideal)</source>
         <translation>四联女巫小屋(理想型)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="205"/>
+        <location filename="../../src/search.h" line="206"/>
         <source>The lower 48-bits provide potential for four swamp huts in spawning range, in one of the best configurations that exist.</source>
         <translation>种子的低48位(二进制)决定了该种子具有成为最佳配置的四联女巫小屋的可能性</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="213"/>
+        <location filename="../../src/search.h" line="214"/>
         <source>Quad-hut (classic)</source>
         <translation>四联女巫小屋(经典型)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="214"/>
+        <location filename="../../src/search.h" line="215"/>
         <source>The lower 48-bits provide potential for four swamp huts in spawning range, in one of the &quot;classic&quot; configurations. (Checks for huts in the nearest 2x2 chunk corners of each region.)</source>
         <translation>种子的低48位(二进制)决定了该种子具有成为经典配置的四联女巫小屋的可能性</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="224"/>
+        <location filename="../../src/search.h" line="225"/>
         <source>Quad-hut (normal)</source>
         <translation>四联女巫小屋(普通型)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="225"/>
+        <location filename="../../src/search.h" line="226"/>
         <source>The lower 48-bits provide potential for four swamp huts in spawning range, such that all of them are within 128 blocks of a single AFK location, including a vertical tolerance for a fall damage chute.</source>
         <translation>种子的低48位(二进制)决定了该种子具有成为普通配置的四联女巫小屋的可能性
 (保证四个小屋都在单人挂机距离内并且都有足够的垂直空间来摔死女巫)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="235"/>
+        <location filename="../../src/search.h" line="236"/>
         <source>Quad-hut (barely)</source>
         <translation>四联女巫小屋(勉强型)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="236"/>
+        <location filename="../../src/search.h" line="237"/>
         <source>The lower 48-bits provide potential for four swamp huts in spawning range, in any configuration, such that the bounding boxes are within 128 blocks of a single AFK location.</source>
         <translation>种子的低48位(二进制)决定了该种子具有成为最差配置的四联女巫小屋的可能性
 (只能保证四个小屋都在单人挂机距离内)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="245"/>
+        <location filename="../../src/search.h" line="246"/>
         <source>Quad-ocean-monument (&gt;95%)</source>
         <translation>四联海底神殿(&gt;95%)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="246"/>
+        <location filename="../../src/search.h" line="247"/>
         <source>The lower 48-bits provide potential for 95% of the area of four ocean monuments to be within 128 blocks of an AFK location.</source>
         <translation>种子的低48位(二进制)决定了该种子具有成为四联海底神殿的可能性, 并且有超过95%的面积落在单人挂机距离内</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="255"/>
+        <location filename="../../src/search.h" line="256"/>
         <source>Quad-ocean-monument (&gt;90%)</source>
         <translation>四联海底神殿(&gt;90%)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="256"/>
+        <location filename="../../src/search.h" line="257"/>
         <source>The lower 48-bits provide potential for 90% of the area of four ocean monuments to be within 128 blocks of an AFK location.</source>
         <translation>种子的低48位(二进制)决定了该种子具有成为四联海底神殿的可能性, 并且有超过90%的面积落在单人挂机距离内</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="287"/>
+        <location filename="../../src/search.h" line="288"/>
         <source>Allows only seeds with the included (+) biomes in the specified area and discard those that have biomes that are explicitly excluded (-).</source>
         <translation>在指定范围内包括所有你想要的(+)群系并排除所有你不要的(-)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="310"/>
+        <location filename="../../src/search.h" line="311"/>
         <source>Allows only seeds with the included (+) biomes in the specified area and discard those that have biomes that are explicitly excluded (-) at layer RIVER with scale 1:4. This layer does not generate ocean variants.</source>
         <translation>在指定范围内包括所有你想要的(+)群系并排除所有你不要的(-)
 但是只生成到1:4层的河流为止, 不生成海洋变种</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="320"/>
+        <location filename="../../src/search.h" line="321"/>
         <source>Allows only seeds with the included (+) biomes in the specified area and discard those that have biomes that are explicitly excluded (-) at layer OCEAN TEMPERATURE with scale 1:256. This generation layer depends only on the lower 48-bits of the seed.</source>
         <translation>在指定范围内包括所有你想要的(+)群系并排除所有你不要的(-)
 仅生成到决定海洋温度的1:256
 这部分群系生成仅由种子低48位决定</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="331"/>
+        <location filename="../../src/search.h" line="332"/>
         <source>Custom limits for the required and allowed climate noise parameters that the specified area should cover.</source>
         <translation>自定义指定区域内的群系的气候参数限制</translation>
     </message>
@@ -2379,304 +2379,304 @@ Leave blank for the default behaviour</source>
     </message>
     <message>
         <location filename="../../src/conditiondialog.cpp" line="602"/>
-        <location filename="../../src/search.h" line="338"/>
+        <location filename="../../src/search.h" line="339"/>
         <source>Climate noise samples</source>
         <translation>气候参数噪声采样</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="339"/>
+        <location filename="../../src/search.h" line="340"/>
         <source>Samples climate noise in a given area to find if a proportion of the biomes match a set of allowed biomes.</source>
         <translation>判断指定区域内的气候参数是否有指定的比例满足要求</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="347"/>
+        <location filename="../../src/search.h" line="348"/>
         <source>Finds the location where a climate parameter reaches its minimum or maximum.</source>
         <translation>找到该区域中气候参数的极值</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="354"/>
+        <location filename="../../src/search.h" line="355"/>
         <source>Finds the center position of a given biome.</source>
         <translation>找到给定群系的中心点</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="360"/>
+        <location filename="../../src/search.h" line="361"/>
         <source>Locate biome center 1:256</source>
         <translation>群系中心定位器 1:256</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="361"/>
+        <location filename="../../src/search.h" line="362"/>
         <source>Finds the center position of a given biome. Based on the 1:256 biome layer.</source>
         <translation>基于1:256群系层找到给定群系的中心点</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="367"/>
+        <location filename="../../src/search.h" line="368"/>
         <source>Temperature categories</source>
         <translation>温度类别</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="368"/>
+        <location filename="../../src/search.h" line="369"/>
         <source>Checks that the area has a minimum of all the required temperature categories.</source>
         <translation>检查这块区域是否包含大于等于你所指定的数目的温度群系</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="474"/>
+        <location filename="../../src/search.h" line="475"/>
         <source>Ocean ruin</source>
         <translation>海底遗迹</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="277"/>
+        <location filename="../../src/search.h" line="278"/>
         <source>Biome samples</source>
         <translation>群系比例</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="265"/>
+        <location filename="../../src/search.h" line="266"/>
         <source>Double Ocean Monument</source>
         <translation>二联海底神殿</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="266"/>
+        <location filename="../../src/search.h" line="267"/>
         <source>Requires two ocean monuments where one monument is within 180 blocks of the other (forming a circle centered at one monument). At least one monument must be within the specified search range. The x and z differences between the two monuments must not be 160 and 80 respectively (i.e., this is the only invalid configuration but still valid for the filter).</source>
         <translatorcomment>简而言之：在给定的范围内存在可以同时被单人刷怪范围完全覆盖的两个海底神殿</translatorcomment>
         <translation>要求以其中一个海底神殿为圆心半径180内存在另一个海底神殿的中心(且其xz差值不为160,80或80,160)
 任意一个海底神殿的中心位于给定范围内条件即可成立</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="278"/>
+        <location filename="../../src/search.h" line="279"/>
         <source>Samples biomes in a given area to find if a proportion of the biomes match a set of allowed biomes.</source>
         <translation>判断指定区域内的群系比例是否满足指定的群系比例</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="286"/>
+        <location filename="../../src/search.h" line="287"/>
         <source>Overworld at scale</source>
         <translation>主世界群系</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="294"/>
+        <location filename="../../src/search.h" line="295"/>
         <source>Nether at scale</source>
         <translation>下界群系</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="295"/>
+        <location filename="../../src/search.h" line="296"/>
         <source>Nether biomes sampled on a scaled grid.</source>
         <translation>以一定比例取样的下界群系</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="301"/>
+        <location filename="../../src/search.h" line="302"/>
         <source>End at scale</source>
         <translation>末地群系</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="302"/>
+        <location filename="../../src/search.h" line="303"/>
         <source>End biomes sampled on a scaled grid.</source>
         <translation>以一定比例取样的末地群系</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="309"/>
+        <location filename="../../src/search.h" line="310"/>
         <source>Biome layer 1:4 RIVER</source>
         <translation>群系筛选 1:4 河流</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="319"/>
+        <location filename="../../src/search.h" line="320"/>
         <source>Biome layer 1:256 O.TEMP</source>
         <translation>群系筛选 1:256 海洋温度</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="330"/>
+        <location filename="../../src/search.h" line="331"/>
         <source>Climate parameters</source>
         <translation>群系气候参数</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="346"/>
+        <location filename="../../src/search.h" line="347"/>
         <source>Locate climate extreme</source>
         <translation>定位群系参数极值</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="353"/>
+        <location filename="../../src/search.h" line="354"/>
         <source>Locate biome center</source>
         <translation>定位群系中心</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="375"/>
+        <location filename="../../src/search.h" line="376"/>
         <source>Spawn</source>
         <translation>出生点</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="382"/>
+        <location filename="../../src/search.h" line="383"/>
         <source>Slime chunk</source>
         <translation>史莱姆区块</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="388"/>
+        <location filename="../../src/search.h" line="389"/>
         <source>Surface height</source>
         <translation>地表高度</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="387"/>
+        <location filename="../../src/search.h" line="390"/>
         <source>Check the approximate surface height at scale 1:4 at a single coordinate.</source>
         <translation>以1:4的比例在某个坐标检查大致地表高度</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="396"/>
+        <location filename="../../src/search.h" line="397"/>
         <source>First stronghold</source>
         <translation>首个要塞</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="395"/>
+        <location filename="../../src/search.h" line="398"/>
         <source>Finds the approxmiate location of the first stronghold (+/-112 blocks). Depends only on the 48-bit seed.</source>
         <translation>仅依靠低48位(二进制)找到第一个要塞的大致位置(+/-112格)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="405"/>
+        <location filename="../../src/search.h" line="406"/>
         <source>Stronghold</source>
         <translation>要塞</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="412"/>
+        <location filename="../../src/search.h" line="413"/>
         <source>Village</source>
         <translation>村庄</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="419"/>
+        <location filename="../../src/search.h" line="420"/>
         <source>Abandoned mineshaft</source>
         <translation>废弃矿井</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="426"/>
+        <location filename="../../src/search.h" line="427"/>
         <source>Desert pyramid</source>
         <translation>沙漠神殿</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="425"/>
+        <location filename="../../src/search.h" line="428"/>
         <source>In version 1.18+, desert pyramids depend on surface height and may fail to generate near caves/aquifers, rivers and oceans.</source>
         <translation>注意, 在1.18中, 林地府邸、沙漠神殿和丛林神殿的生成还会考虑其表面的高度, 所以其在（含水）洞穴、河流或者海洋群系（甚至是较高的沙丘）周围可能会生成失败</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="435"/>
+        <location filename="../../src/search.h" line="436"/>
         <source>Jungle temple</source>
         <translation>丛林神殿</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="434"/>
+        <location filename="../../src/search.h" line="437"/>
         <source>In version 1.18+, jungle temples depend on surface height and may fail to generate near caves/aquifers, rivers and oceans.</source>
         <translation>注意, 在1.18中, 林地府邸、沙漠神殿和丛林神殿的生成还会考虑其表面的高度, 所以其在（含水）洞穴、河流或者海洋群系（甚至是较高的沙丘）周围可能会生成失败</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="444"/>
+        <location filename="../../src/search.h" line="445"/>
         <source>Swamp hut</source>
         <translation>女巫小屋</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="451"/>
+        <location filename="../../src/search.h" line="452"/>
         <source>Ocean monument</source>
         <translation>海底神殿</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="458"/>
+        <location filename="../../src/search.h" line="459"/>
         <source>Igloo</source>
         <translation>冰屋</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="465"/>
+        <location filename="../../src/search.h" line="466"/>
         <source>Woodland mansion</source>
         <translation>林地府邸</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="464"/>
+        <location filename="../../src/search.h" line="467"/>
         <source>In version 1.18+, mansions depend on surface height and may fail to generate near caves/aquifers, rivers and oceans.</source>
         <translation>注意, 在1.18中, 林地府邸、沙漠神殿和丛林神殿的生成还会考虑其表面的高度, 所以其在（含水）洞穴、河流或者海洋群系（甚至是较高的沙丘）周围可能会生成失败</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="481"/>
+        <location filename="../../src/search.h" line="482"/>
         <source>Shipwreck</source>
         <translation>沉船</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="488"/>
+        <location filename="../../src/search.h" line="489"/>
         <source>Buried treasure</source>
         <translation>宝藏</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="487"/>
+        <location filename="../../src/search.h" line="490"/>
         <source>Buried treasures are always positioned near the center of a chunk rather than a chunk boarder. Make sure the testing area is set accordingly.</source>
         <translation>宝藏总是出现在区块中心附近而不是区块边界附近, 请合理划定查找范围</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="498"/>
+        <location filename="../../src/search.h" line="499"/>
         <source>Desert well</source>
         <translation>沙漠水井</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="505"/>
+        <location filename="../../src/search.h" line="506"/>
         <source>Pillager outpost</source>
         <translation>掠夺者前哨站</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="512"/>
+        <location filename="../../src/search.h" line="513"/>
         <source>Ancient city</source>
         <translation>远古城市</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="519"/>
+        <location filename="../../src/search.h" line="520"/>
         <source>Trail ruins</source>
         <translation>古迹废墟</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="526"/>
+        <location filename="../../src/search.h" line="527"/>
         <source>Trial chambers</source>
         <translation>试炼密室</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="533"/>
+        <location filename="../../src/search.h" line="534"/>
         <source>Ruined portal (overworld)</source>
         <translation>废弃传送门(主世界)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="540"/>
+        <location filename="../../src/search.h" line="571"/>
         <source>Ruined portal (nether)</source>
         <translation>废弃传送门(下界)</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="547"/>
+        <location filename="../../src/search.h" line="557"/>
         <source>Nether fortress</source>
         <translation>下界要塞</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="554"/>
+        <location filename="../../src/search.h" line="564"/>
         <source>Bastion remnant</source>
         <translation>堡垒遗迹</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="561"/>
+        <location filename="../../src/search.h" line="585"/>
         <source>End city</source>
         <translation>末地城</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="568"/>
+        <location filename="../../src/search.h" line="592"/>
         <source>End gateway</source>
         <translation>末地(返程)折跃门</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="567"/>
+        <location filename="../../src/search.h" line="593"/>
         <source>Checks only scattered return gateways. Does not include those generated when defeating the dragon.</source>
         <translation>特指返程折跃门, 而非那些你打龙开的折跃门</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="577"/>
+        <location filename="../../src/search.h" line="578"/>
         <source>Nether Fossil</source>
         <translation>下界化石</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="577"/>
+        <location filename="../../src/search.h" line="548"/>
         <source>Overworld fossil</source>
         <translation>主世界化石</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="578"/>
+        <location filename="../../src/search.h" line="549"/>
         <source>Coal fossils (1.13+) and diamond fossils (1.18+) in desert/swamp biomes. Uses terrain checks and may be slower than other structure filters.</source>
         <translation>生成于沙漠和沼泽的煤炭化石(1.13+)和钻石化石(1.18+)，因为需要进行地形检查所以可能慢于其他结构搜索条件</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="586"/>
+        <location filename="../../src/search.h" line="541"/>
         <source>Abandoned camp</source>
         <translation>废弃营地</translation>
     </message>
@@ -3853,8 +3853,8 @@ Applies only to feature-structures of region-size = 32 and chunk-gap = 8, in par
     </message>
     <message>
         <location filename="../../src/mainwindow.ui" line="731"/>
-        <location filename="../../src/mainwindow.cpp" line="1049"/>
-        <location filename="../../src/mainwindow.cpp" line="1359"/>
+        <location filename="../../src/mainwindow.cpp" line="1051"/>
+        <location filename="../../src/mainwindow.cpp" line="1362"/>
         <source>Undock map</source>
         <translation>开启地图小窗</translation>
     </message>
@@ -3924,12 +3924,12 @@ Applies only to feature-structures of region-size = 32 and chunk-gap = 8, in par
         <translation>末地</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="339"/>
+        <location filename="../../src/mainwindow.cpp" line="341"/>
         <source>Show %1</source>
         <translation>显示 %1</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="216"/>
+        <location filename="../../src/mainwindow.cpp" line="218"/>
         <source>Conditions</source>
         <translation>条件</translation>
     </message>
@@ -3944,99 +3944,99 @@ Applies only to feature-structures of region-size = 32 and chunk-gap = 8, in par
         <translation>前往坐标原点并重置缩放比例</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="220"/>
+        <location filename="../../src/mainwindow.cpp" line="222"/>
         <source>Help: Conditions</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="221"/>
+        <location filename="../../src/mainwindow.cpp" line="223"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The search conditions define the properties by which potential seeds are filtered.&lt;/p&gt;&lt;p&gt;Conditions can reference each other to produce relative positional dependencies (indicated with the ID in square brackets [XY]). When a condition passes its check, it usually yields just one location that other conditions can reference. An exception to this are structure conditions with exactly one required instance. In this case, each found structure occurence is examined separately instead. On the other hand, a condition that checks for a structure cluster, will average the position of all occurences and yield a single position.&lt;/p&gt;&lt;p&gt;Standard biome conditions yield the center of the testing area as they evaluate the area as a whole. To locate the position of a given biome you can use the designated &lt;b&gt;locate&lt;/b&gt; filters, or use a spiral iterator to scan an area with a localized condition.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="245"/>
+        <location filename="../../src/mainwindow.cpp" line="247"/>
         <source>Seed generator (48-bit)</source>
         <translation>种子生成器(低48二进制位)</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="248"/>
+        <location filename="../../src/mainwindow.cpp" line="250"/>
         <source>Help: Seed generator</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="249"/>
+        <location filename="../../src/mainwindow.cpp" line="251"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;For some searches, the 48-bit structure seed candidates can be generated without searching, which can vastly reduce the search space that has to be checked.&lt;/p&gt;&lt;p&gt;The generator mode &lt;b&gt;Auto&lt;/b&gt; is recommended for general use, which automatically selects suitable options based on the conditions list.&lt;/p&gt;&lt;p&gt;The &lt;b&gt;Quad-feature&lt;/b&gt; mode produces candidates for quad&amp;#8209;structures that have a uniform distribution of region&amp;#8209;size=32 and chunk&amp;#8209;gap=8, such as swamp huts.&lt;/p&gt;&lt;p&gt;A perfect &lt;b&gt;Quad-monument&lt;/b&gt; structure constellation does not actually exist, but some extremely rare structure seed bases get close, with over 90&amp;#37; of the area within 128 blocks. The generator uses a precomputed list of these seed bases.&lt;/p&gt;&lt;p&gt;Using a &lt;b&gt;Seed list&lt;/b&gt; you can provide a custom set of 48-bit candidates. Optionally, a salt value can be added and the seeds can be region transposed.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="273"/>
+        <location filename="../../src/mainwindow.cpp" line="275"/>
         <source>Matching seeds</source>
         <translation>符合条件的种子</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="279"/>
+        <location filename="../../src/mainwindow.cpp" line="281"/>
         <source>Help: Matching seeds</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="280"/>
+        <location filename="../../src/mainwindow.cpp" line="282"/>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;The list of seeds acts as a buffer onto which suitable seeds are added when they are found. You can also copy the seed list, or paste seeds into the list. Selecting a seed will open it in the map view.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="576"/>
+        <location filename="../../src/mainwindow.cpp" line="578"/>
         <source>Failed to open file:
 &quot;%1&quot;</source>
         <translation>无法打开以下文件:
 &quot;%1&quot;</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="816"/>
+        <location filename="../../src/mainwindow.cpp" line="818"/>
         <source>text</source>
         <comment>Seed input type</comment>
         <translatorcomment>种子导入文件类型</translatorcomment>
         <translation>文本文件</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="818"/>
+        <location filename="../../src/mainwindow.cpp" line="820"/>
         <source>random</source>
         <comment>Seed input type</comment>
         <translatorcomment>种子导入文件类型</translatorcomment>
         <translation>任意文件</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="832"/>
+        <location filename="../../src/mainwindow.cpp" line="834"/>
         <source>Save progress</source>
         <translation>导出进度</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="831"/>
-        <location filename="../../src/mainwindow.cpp" line="844"/>
+        <location filename="../../src/mainwindow.cpp" line="833"/>
+        <location filename="../../src/mainwindow.cpp" line="846"/>
         <source>Session files (*.session *.txt);;Any files (*)</source>
         <translation>会话文件 (*.session *.txt);;任意文件 (*)</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="854"/>
+        <location filename="../../src/mainwindow.cpp" line="856"/>
         <source>Load progress</source>
         <translation>导入进度</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="1034"/>
+        <location filename="../../src/mainwindow.cpp" line="1036"/>
         <source>Save screenshot</source>
         <translation>保存截图</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="1033"/>
+        <location filename="../../src/mainwindow.cpp" line="1035"/>
         <source>Images (*.png *.jpg *.ppm)</source>
         <translation>图像文件 (*.png *.jpg *.ppm)</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="1055"/>
+        <location filename="../../src/mainwindow.cpp" line="1057"/>
         <source>Redock map</source>
         <translation>关闭地图小窗</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="1204"/>
+        <location filename="../../src/mainwindow.cpp" line="1207"/>
         <source>The application will need to be restarted before all changes can take effect.</source>
         <translation>Cubiomes Viewer需要重启以应用所有更改</translation>
     </message>
@@ -4159,32 +4159,37 @@ Applies only to feature-structures of region-size = 32 and chunk-gap = 8, in par
         <translation>要塞</translation>
     </message>
     <message>
-        <location filename="../../src/config.cpp" line="165"/>
+        <location filename="../../src/config.cpp" line="167"/>
         <source>Abandoned Camp</source>
         <translation>废弃营地</translation>
     </message>
     <message>
-        <location filename="../../src/config.cpp" line="166"/>
+        <location filename="../../src/config.cpp" line="165"/>
         <source>Nether Fortress</source>
         <translation>下界要塞</translation>
     </message>
     <message>
-        <location filename="../../src/config.cpp" line="167"/>
+        <location filename="../../src/config.cpp" line="166"/>
         <source>Bastion Remnant</source>
         <translation>堡垒遗迹</translation>
     </message>
     <message>
-        <location filename="../../src/config.cpp" line="167"/>
+        <location filename="../../src/config.cpp" line="168"/>
+        <source>Fossil</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../../src/config.cpp" line="169"/>
         <source>Nether Fossil</source>
         <translation>下界化石</translation>
     </message>
     <message>
-        <location filename="../../src/config.cpp" line="168"/>
+        <location filename="../../src/config.cpp" line="170"/>
         <source>End City</source>
         <translation>末地城</translation>
     </message>
     <message>
-        <location filename="../../src/config.cpp" line="170"/>
+        <location filename="../../src/config.cpp" line="171"/>
         <source>End Gateway</source>
         <translation>末地折跃门</translation>
     </message>
@@ -4403,7 +4408,7 @@ In versions 1.19 - 1.19.2, the world generation can have interesting artifacts a
         <translation>信息</translation>
     </message>
     <message>
-        <location filename="../../src/mainwindow.cpp" line="589"/>
+        <location filename="../../src/mainwindow.cpp" line="591"/>
         <source>Failed to open session file:
 &quot;%1&quot;</source>
         <translation>无法打开以下进度文件:
