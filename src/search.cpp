@@ -9,6 +9,7 @@
 #include "cubiomes/quadbase.h"
 #include "cubiomes/features/end_city.h"
 #include "cubiomes/features/fortress.h"
+#include "overworld_fossil_scan.h"
 
 #include <QApplication>
 #include <QByteArray>
@@ -345,7 +346,7 @@ void SearchThreadEnv::prepareSurfaceNoise(int dim)
 {
     if (surfdim != dim)
     {
-        initSurfaceNoise(&sn, dim, seed, this->mc);
+        initSurfaceNoise(&sn, dim, seed, mc);
         surfdim = dim;
     }
 }
@@ -1631,6 +1632,104 @@ L_qm_any:
         }
         return COND_FAILED;
 
+
+    case F_FOSSIL:
+    {
+        // Overworld fossils are per-chunk decorators (not StructureConfig).
+        // Full terrain/biome checks need the 64-bit seed.
+        if (env->searchpass != PASS_FULL_64)
+            return COND_MAYBE_POS_INVAL;
+
+        int ax1 = x1 < x2 ? x1 : x2;
+        int az1 = z1 < z2 ? z1 : z2;
+        int ax2 = (x1 < x2 ? x2 : x1) + 1;
+        int az2 = (z1 < z2 ? z2 : z1) + 1;
+        // Pad one chunk: 1.18+ fossils are centered and can drift near edges.
+        if (!rmax)
+        {
+            ax1 -= 16;
+            az1 -= 16;
+            ax2 += 16;
+            az2 += 16;
+        }
+        else
+        {
+            // Cover all chunks that could satisfy the radius.
+            int rr = cond->rmax > 0 ? cond->rmax : 0;
+            ax1 = at.x - rr - 16;
+            az1 = at.z - rr - 16;
+            ax2 = at.x + rr + 16 + 1;
+            az2 = at.z + rr + 16 + 1;
+        }
+
+        OverworldFossilPos fbuf[MAX_INSTANCES];
+        int found = getOverworldFossils(env->mc, env->seed, ax1, az1, ax2, az2,
+                fbuf, MAX_INSTANCES, 0);
+        if (found < 0)
+            found = 0;
+
+        // Collect hits. Do not re-filter by the raw block rect: the scanner
+        // already accepted fossils by chunk origin, while reported X/Z can sit
+        // outside that chunk after 1.18 centering.
+        xt = zt = 0;
+        icnt = 0;
+        int cap = imax ? *imax : MAX_INSTANCES;
+        if (cap > MAX_INSTANCES)
+            cap = MAX_INSTANCES;
+        for (int i = 0; i < found; i++)
+        {
+            Pos fp = { fbuf[i].x, fbuf[i].z };
+            if (rmax)
+            {
+                int dx = fp.x - at.x;
+                int dz = fp.z - at.z;
+                int64_t rsq = dx*(int64_t)dx + dz*(int64_t)dz;
+                if (rsq >= rmax)
+                    continue;
+            }
+            if (cond->skipref && fp.x == at.x && fp.z == at.z)
+                continue;
+
+            if (icnt < cap)
+            {
+                if (imax)
+                    cent[icnt] = fp;
+                else
+                    p[icnt] = fp;
+            }
+            xt += fp.x;
+            zt += fp.z;
+            icnt++;
+        }
+
+        if (imax && cond->count > 0)
+        {   // leaf / instance list: need at least cond->count hits
+            if (icnt > *imax)
+                icnt = *imax;
+            *imax = icnt;
+            if (icnt >= cond->count)
+                return COND_OK;
+            return COND_FAILED;
+        }
+
+        // Average-center path (imax == NULL), same pattern as mineshafts.
+        if (cond->count <= 0)
+        {
+            cent->x = (x1 + x2) >> 1;
+            cent->z = (z1 + z2) >> 1;
+            if (imax) *imax = 1;
+            if (icnt == 0)
+                return COND_OK;
+        }
+        else if (icnt >= cond->count)
+        {
+            cent->x = xt / icnt;
+            cent->z = zt / icnt;
+            if (imax) *imax = 1;
+            return COND_OK;
+        }
+        return COND_FAILED;
+    }
 
     case F_MINESHAFT:
 

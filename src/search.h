@@ -93,8 +93,9 @@ enum
     F_NOISE_SAMPLE,
     F_CHAMBERS,
     F_DM,  // Double Monument - added at end for backwards compatibility
-    F_FOSSILN,
+    F_FOSSIL,
     F_CAMP,
+    F_FOSSILN,
     // new filters should be added here at the end to keep some downwards compatibility
     FILTER_MAX,
 };
@@ -540,6 +541,15 @@ static const struct FilterList : private FilterInfo
             QT_TRANSLATE_NOOP("Filter", "Abandoned camp"),
             ""
         };
+        
+        list[F_FOSSIL] = FilterInfo{
+            CAT_STRUCT, 1, LOC_RAD, 0, 1, BR_CLUST, MC_1_13, MC_NEWEST, 0, 0, disp++,
+            "fossil",
+            QT_TRANSLATE_NOOP("Filter", "Overworld fossil"),
+            QT_TRANSLATE_NOOP("Filter",
+            "Coal fossils (1.13+) and diamond fossils (1.18+) in desert/swamp biomes. "
+            "Uses terrain checks and may be slower than other structure filters.")
+        };
 
         list[F_FORTRESS] = FilterInfo{
             CAT_STRUCT, 0, LOC_RAD, Fortress, 1, BR_CLUST, MC_1_0, MC_NEWEST, -1, 0, disp++,
@@ -584,6 +594,7 @@ static const struct FilterList : private FilterInfo
             "Checks only scattered return gateways. Does not include those generated "
             "when defeating the dragon.")
         };
+
     }
 }
 g_filterinfo;
