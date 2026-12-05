@@ -95,6 +95,7 @@ enum
     F_DM,  // Double Monument - added at end for backwards compatibility
     F_FOSSIL,
     F_CAMP,
+    F_FOSSILN,
     // new filters should be added here at the end to keep some downwards compatibility
     FILTER_MAX,
 };
@@ -534,11 +535,20 @@ static const struct FilterList : private FilterInfo
             ""
         };
 
-        list[F_PORTALN] = FilterInfo{
-            CAT_STRUCT, 0, LOC_RAD, Ruined_Portal_N, 1, BR_CLUST, MC_1_16_1, MC_NEWEST, -1, 0, disp++,
-            "portal",
-            QT_TRANSLATE_NOOP("Filter", "Ruined portal (nether)"),
+        list[F_CAMP] = FilterInfo{
+            CAT_STRUCT, 1, LOC_RAD, Abandoned_Camp, 1, BR_CLUST, MC_26_3, MC_NEWEST, 0, 0, disp++,
+            "camp",
+            QT_TRANSLATE_NOOP("Filter", "Abandoned camp"),
             ""
+        };
+        
+        list[F_FOSSIL] = FilterInfo{
+            CAT_STRUCT, 1, LOC_RAD, 0, 1, BR_CLUST, MC_1_13, MC_NEWEST, 0, 0, disp++,
+            "fossil",
+            QT_TRANSLATE_NOOP("Filter", "Overworld fossil"),
+            QT_TRANSLATE_NOOP("Filter",
+            "Coal fossils (1.13+) and diamond fossils (1.18+) in desert/swamp biomes. "
+            "Uses terrain checks and may be slower than other structure filters.")
         };
 
         list[F_FORTRESS] = FilterInfo{
@@ -552,6 +562,20 @@ static const struct FilterList : private FilterInfo
             CAT_STRUCT, 0, LOC_RAD, Bastion, 1, BR_CLUST, MC_1_16_1, MC_NEWEST, -1, 0, disp++,
             "bastion",
             QT_TRANSLATE_NOOP("Filter", "Bastion remnant"),
+            ""
+        };
+
+        list[F_PORTALN] = FilterInfo{
+            CAT_STRUCT, 0, LOC_RAD, Ruined_Portal_N, 1, BR_CLUST, MC_1_16_1, MC_NEWEST, -1, 0, disp++,
+            "portal",
+            QT_TRANSLATE_NOOP("Filter", "Ruined portal (nether)"),
+            ""
+        };
+
+        list[F_FOSSILN] = FilterInfo{
+            CAT_STRUCT, 0, LOC_RAD, Nether_Fossil, 1, BR_CLUST, MC_1_16_1, MC_NEWEST, -1, 0, disp++,
+            "fossiln",
+            QT_TRANSLATE_NOOP("Filter", "Nether Fossil"),
             ""
         };
 
@@ -571,21 +595,6 @@ static const struct FilterList : private FilterInfo
             "when defeating the dragon.")
         };
 
-        list[F_FOSSIL] = FilterInfo{
-            CAT_STRUCT, 1, LOC_RAD, 0, 1, BR_CLUST, MC_1_13, MC_NEWEST, 0, 0, disp++,
-            "fossil",
-            QT_TRANSLATE_NOOP("Filter", "Overworld fossil"),
-            QT_TRANSLATE_NOOP("Filter",
-            "Coal fossils (1.13+) and diamond fossils (1.18+) in desert/swamp biomes. "
-            "Uses terrain checks and may be slower than other structure filters.")
-        };
-
-        list[F_CAMP] = FilterInfo{
-            CAT_STRUCT, 1, LOC_RAD, Abandoned_Camp, 1, BR_CLUST, MC_26_3, MC_NEWEST, 0, 0, disp++,
-            "camp",
-            QT_TRANSLATE_NOOP("Filter", "Abandoned camp"),
-            ""
-        };
     }
 }
 g_filterinfo;

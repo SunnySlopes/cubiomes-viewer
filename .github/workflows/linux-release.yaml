@@ -1,0 +1,54 @@
+name: Linux Release
+
+on:
+  push:
+    branches:
+      - 'trunk'
+    tags:
+      - 'v*'
+  pull_request:
+  workflow_dispatch:
+
+env:
+  PROG:       cubiomes-viewer
+  SOURCE_DIR: ${{github.workspace}}
+
+jobs:
+  build:
+    runs-on: ubuntu-22.04
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Install Qt5 Dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y \
+            build-essential cmake \
+            qtbase5-dev qt5-qmake \
+            libqt5svg5-dev libqt5opengl5-dev
+
+      - name: Build
+        working-directory: ${{env.SOURCE_DIR}}
+        run: |
+             mkdir build
+             cd build
+             qmake ..
+             make -j$(nproc)
+             cd ..
+             cp build/${{env.PROG}} ${{env.PROG}}
+
+      - name: Smoke test (offscreen)
+        working-directory: ${{env.SOURCE_DIR}}
+        run: |
+             QT_QPA_PLATFORM=offscreen ./${{env.PROG}} --version
+             QT_QPA_PLATFORM=offscreen ./${{env.PROG}} --help
+
+      - name: Save build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{env.PROG}}-linux
+          path: ${{env.SOURCE_DIR}}/${{env.PROG}}

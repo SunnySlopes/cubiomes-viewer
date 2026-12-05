@@ -6,6 +6,8 @@ on:
       - 'trunk'
     tags:
       - 'v*'
+  pull_request:
+  workflow_dispatch:
 
 defaults:
   run:
@@ -18,10 +20,10 @@ env:
 
 jobs:
   build:
-    runs-on: windows-2019
+    runs-on: windows-2025
 
     steps:
-      - name: Checkout repo
+      - name: Checkout
         uses: actions/checkout@v4
         with:
           submodules: recursive
@@ -42,8 +44,13 @@ jobs:
         working-directory: ${{env.SOURCE_DIR}}
         run:  |
               qmake CONFIG+=release ${{env.SOURCE_DIR}}
-              mingw32-make
-              
+              mingw32-make -j4
+
+      - name: Show version
+        working-directory: ${{env.SOURCE_DIR}}
+        run:  |
+              release\${{env.PROG}}.exe --version
+
       - name: Deploy
         working-directory: ${{env.SOURCE_DIR}}
         run:  |
@@ -57,5 +64,3 @@ jobs:
         with:
           name: ${{env.PROG}}-win
           path: ${{env.SOURCE_DIR}}\${{env.PROG}}
-
-

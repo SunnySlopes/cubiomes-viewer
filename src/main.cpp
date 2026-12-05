@@ -120,6 +120,13 @@ int main(int argc, char *argv[])
         QGuiApplication::setDesktopFileName("com.github.cubitect.cubiomes-viewer");
         QApplication::setAttribute(Qt::AA_UseStyleSheetPropagationInWidgetStyles, false);
 
+#if defined(Q_OS_LINUX) && !defined(WASM)
+        // Only force X11 on Linux: on Windows/macOS this would break the
+        // default platform plugin. Respect an explicitly set platform
+        // (e.g. QT_QPA_PLATFORM=offscreen for headless smoke tests).
+        if (qEnvironmentVariableIsEmpty("QT_QPA_PLATFORM"))
+            qputenv("QT_QPA_PLATFORM","xcb");
+#endif
         QApplication app(argc, argv);
 
         MainWindow mw(sessionpath, resultspath);

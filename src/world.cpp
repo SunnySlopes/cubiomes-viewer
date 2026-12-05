@@ -47,7 +47,7 @@ const QPixmap& getMapIcon(int opt, VarPos *vp)
     {
         for (int sopt = D_DESERT; sopt <= D_STRONGHOLD; sopt++)
             icons[sopt] = getPix(mapopt2str(sopt), w);
-        icons[D_PORTALN] = icons[D_PORTAL];
+        //icons[D_PORTALN] = icons[D_PORTAL];
         iconzvil         = getPix("zombie", w);
         icongiant        = getPix("portal_giant", w);
         iconship         = getPix("end_ship", w);

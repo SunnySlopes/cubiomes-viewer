@@ -2511,7 +2511,7 @@ Leave blank for the default behaviour</source>
         <translation>地表高度</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="389"/>
+        <location filename="../../src/search.h" line="387"/>
         <source>Check the approximate surface height at scale 1:4 at a single coordinate.</source>
         <translation>以1:4的比例在某个坐标检查大致地表高度</translation>
     </message>
@@ -2521,7 +2521,7 @@ Leave blank for the default behaviour</source>
         <translation>首个要塞</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="397"/>
+        <location filename="../../src/search.h" line="395"/>
         <source>Finds the approxmiate location of the first stronghold (+/-112 blocks). Depends only on the 48-bit seed.</source>
         <translation>仅依靠低48位(二进制)找到第一个要塞的大致位置(+/-112格)</translation>
     </message>
@@ -2546,7 +2546,7 @@ Leave blank for the default behaviour</source>
         <translation>沙漠神殿</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="427"/>
+        <location filename="../../src/search.h" line="425"/>
         <source>In version 1.18+, desert pyramids depend on surface height and may fail to generate near caves/aquifers, rivers and oceans.</source>
         <translation>注意, 在1.18中, 林地府邸、沙漠神殿和丛林神殿的生成还会考虑其表面的高度, 所以其在（含水）洞穴、河流或者海洋群系（甚至是较高的沙丘）周围可能会生成失败</translation>
     </message>
@@ -2556,7 +2556,7 @@ Leave blank for the default behaviour</source>
         <translation>丛林神殿</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="436"/>
+        <location filename="../../src/search.h" line="434"/>
         <source>In version 1.18+, jungle temples depend on surface height and may fail to generate near caves/aquifers, rivers and oceans.</source>
         <translation>注意, 在1.18中, 林地府邸、沙漠神殿和丛林神殿的生成还会考虑其表面的高度, 所以其在（含水）洞穴、河流或者海洋群系（甚至是较高的沙丘）周围可能会生成失败</translation>
     </message>
@@ -2581,7 +2581,7 @@ Leave blank for the default behaviour</source>
         <translation>林地府邸</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="466"/>
+        <location filename="../../src/search.h" line="464"/>
         <source>In version 1.18+, mansions depend on surface height and may fail to generate near caves/aquifers, rivers and oceans.</source>
         <translation>注意, 在1.18中, 林地府邸、沙漠神殿和丛林神殿的生成还会考虑其表面的高度, 所以其在（含水）洞穴、河流或者海洋群系（甚至是较高的沙丘）周围可能会生成失败</translation>
     </message>
@@ -2596,7 +2596,7 @@ Leave blank for the default behaviour</source>
         <translation>宝藏</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="489"/>
+        <location filename="../../src/search.h" line="487"/>
         <source>Buried treasures are always positioned near the center of a chunk rather than a chunk boarder. Make sure the testing area is set accordingly.</source>
         <translation>宝藏总是出现在区块中心附近而不是区块边界附近, 请合理划定查找范围</translation>
     </message>
@@ -2656,9 +2656,14 @@ Leave blank for the default behaviour</source>
         <translation>末地(返程)折跃门</translation>
     </message>
     <message>
-        <location filename="../../src/search.h" line="569"/>
+        <location filename="../../src/search.h" line="567"/>
         <source>Checks only scattered return gateways. Does not include those generated when defeating the dragon.</source>
         <translation>特指返程折跃门, 而非那些你打龙开的折跃门</translation>
+    </message>
+    <message>
+        <location filename="../../src/search.h" line="577"/>
+        <source>Nether Fossil</source>
+        <translation>下界化石</translation>
     </message>
     <message>
         <location filename="../../src/search.h" line="577"/>
@@ -4155,26 +4160,26 @@ Applies only to feature-structures of region-size = 32 and chunk-gap = 8, in par
     </message>
     <message>
         <location filename="../../src/config.cpp" line="165"/>
+        <source>Abandoned Camp</source>
+        <translation>废弃营地</translation>
+    </message>
+    <message>
+        <location filename="../../src/config.cpp" line="166"/>
         <source>Nether Fortress</source>
         <translation>下界要塞</translation>
     </message>
     <message>
-        <location filename="../../src/config.cpp" line="166"/>
+        <location filename="../../src/config.cpp" line="167"/>
         <source>Bastion Remnant</source>
         <translation>堡垒遗迹</translation>
     </message>
     <message>
         <location filename="../../src/config.cpp" line="167"/>
-        <source>Abandoned Camp</source>
-        <translation>废弃营地</translation>
+        <source>Nether Fossil</source>
+        <translation>下界化石</translation>
     </message>
     <message>
         <location filename="../../src/config.cpp" line="168"/>
-        <source>Fossil</source>
-        <translation>主世界化石</translation>
-    </message>
-    <message>
-        <location filename="../../src/config.cpp" line="169"/>
         <source>End City</source>
         <translation>末地城</translation>
     </message>
